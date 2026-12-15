@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "1530224149715": {
@@ -7,12 +16,12 @@
           "type": "slider_list",
           "disabled": true,
           "settings": {
-            "image": "shopify:\/\/shop_images\/Valentine_s-Banner-Desktop.jpg",
-            "banner_link": "https:\/\/nacach.com\/discount\/VDAY24",
+            "image": "shopify://shop_images/Valentine_s-Banner-Desktop.jpg",
+            "banner_link": "https://nacach.com/discount/VDAY24",
             "position": "center",
             "imgpositionvertical": "center",
             "show_video": "no",
-            "video_url": "\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/pexels-video.mp4?v=1606911432",
+            "video_url": "//cdn.shopify.com/s/files/1/0130/5041/3114/files/pexels-video.mp4?v=1606911432",
             "loopvideo": false,
             "muted_video": true,
             "show_infoblock": "no",
@@ -49,7 +58,7 @@
             "btn_custom_styles": "",
             "btn_custom_styles_hover": "",
             "show_customhtml": "no",
-            "code": "<img src=\"\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose<\/div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme<\/div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer<\/div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!<\/a><\/div>\n<\/div>",
+            "code": "<img src=\"//cdn.shopify.com/s/files/1/0130/5041/3114/files/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose</div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme</div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer</div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!</a></div>\n</div>",
             "show_mask": false,
             "show_mask_color": "#191919",
             "show_mask_alpha": 30
@@ -58,8 +67,8 @@
         "slider_list_UMyPLr": {
           "type": "slider_list",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Banner_main.jpg",
-            "banner_link": "https:\/\/nacach.com\/collections\/moroccan-gold-wax",
+            "image": "shopify://shop_images/Banner_main.jpg",
+            "banner_link": "https://nacach.com/collections/moroccan-gold-wax",
             "position": "center",
             "imgpositionvertical": "center",
             "show_video": "no",
@@ -100,7 +109,7 @@
             "btn_custom_styles": "",
             "btn_custom_styles_hover": "",
             "show_customhtml": "no",
-            "code": "<img src=\"\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose<\/div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme<\/div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer<\/div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!<\/a><\/div>\n<\/div>",
+            "code": "<img src=\"//cdn.shopify.com/s/files/1/0130/5041/3114/files/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose</div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme</div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer</div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!</a></div>\n</div>",
             "show_mask": false,
             "show_mask_color": "#191919",
             "show_mask_alpha": 30
@@ -109,12 +118,12 @@
         "8db9a438-a368-4f01-99a9-61b23de64d17": {
           "type": "slider_list",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Nacach_Wax_-_Web_Banner_-_Hypoallergenic_Hard_Wax_-_1920x850_1_1.jpg",
-            "banner_link": "https:\/\/nacach.com\/collections\/moroccan-gold-wax",
+            "image": "shopify://shop_images/Nacach_Wax_-_Web_Banner_-_Hypoallergenic_Hard_Wax_-_1920x850_1_1.jpg",
+            "banner_link": "https://nacach.com/collections/moroccan-gold-wax",
             "position": "center",
             "imgpositionvertical": "center",
             "show_video": "no",
-            "video_url": "\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/pexels-video.mp4?v=1606911432",
+            "video_url": "//cdn.shopify.com/s/files/1/0130/5041/3114/files/pexels-video.mp4?v=1606911432",
             "loopvideo": false,
             "muted_video": true,
             "show_infoblock": "yes",
@@ -151,7 +160,7 @@
             "btn_custom_styles": "",
             "btn_custom_styles_hover": "",
             "show_customhtml": "no",
-            "code": "<img src=\"\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose<\/div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme<\/div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer<\/div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!<\/a><\/div>\n<\/div>",
+            "code": "<img src=\"//cdn.shopify.com/s/files/1/0130/5041/3114/files/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose</div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme</div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer</div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!</a></div>\n</div>",
             "show_mask": false,
             "show_mask_color": "#191919",
             "show_mask_alpha": 30
@@ -160,12 +169,12 @@
         "c1337243-ce2b-4cd5-b826-1beb9706159c": {
           "type": "slider_list",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Nacach_Wax_-_Web_Banner_-_Pink_Resin_Collection_-_1920x850_1.jpg",
-            "banner_link": "https:\/\/nacach.com\/search?type=product&q=pure+pink",
+            "image": "shopify://shop_images/Nacach_Wax_-_Web_Banner_-_Pink_Resin_Collection_-_1920x850_1.jpg",
+            "banner_link": "https://nacach.com/search?type=product&q=pure+pink",
             "position": "center",
             "imgpositionvertical": "center",
             "show_video": "no",
-            "video_url": "\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/pexels-video.mp4?v=1606911432",
+            "video_url": "//cdn.shopify.com/s/files/1/0130/5041/3114/files/pexels-video.mp4?v=1606911432",
             "loopvideo": false,
             "muted_video": true,
             "show_infoblock": "yes",
@@ -202,7 +211,7 @@
             "btn_custom_styles": "",
             "btn_custom_styles_hover": "",
             "show_customhtml": "no",
-            "code": "<img src=\"\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose<\/div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme<\/div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer<\/div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!<\/a><\/div>\n<\/div>",
+            "code": "<img src=\"//cdn.shopify.com/s/files/1/0130/5041/3114/files/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose</div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme</div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer</div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!</a></div>\n</div>",
             "show_mask": false,
             "show_mask_color": "#191919",
             "show_mask_alpha": 30
@@ -211,12 +220,12 @@
         "1530224176253": {
           "type": "slider_list",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Nacach_Wax_-_Web_Banner_-_Waxing_Kits_-_1920x850_2.jpg",
-            "banner_link": "shopify:\/\/collections\/waxing-kits",
+            "image": "shopify://shop_images/Nacach_Wax_-_Web_Banner_-_Waxing_Kits_-_1920x850_2.jpg",
+            "banner_link": "shopify://collections/waxing-kits",
             "position": "center",
             "imgpositionvertical": "center",
             "show_video": "no",
-            "video_url": "\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/Video.mp4?7607761490217037888",
+            "video_url": "//cdn.shopify.com/s/files/1/0130/5041/3114/files/Video.mp4?7607761490217037888",
             "loopvideo": false,
             "muted_video": true,
             "show_infoblock": "no",
@@ -253,7 +262,7 @@
             "btn_custom_styles": "",
             "btn_custom_styles_hover": "",
             "show_customhtml": "no",
-            "code": "<img src=\"\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multi-Purpose<\/div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme<\/div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer<\/div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!<\/a><\/div>\n<\/div>",
+            "code": "<img src=\"//cdn.shopify.com/s/files/1/0130/5041/3114/files/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multi-Purpose</div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme</div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer</div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!</a></div>\n</div>",
             "show_mask": false,
             "show_mask_color": "#e9e7e7",
             "show_mask_alpha": 35
@@ -263,12 +272,12 @@
           "type": "slider_list",
           "disabled": true,
           "settings": {
-            "image": "shopify:\/\/shop_images\/4_1800_x_650_1.jpg",
-            "banner_link": "https:\/\/nacach.com\/collections\/ALL",
+            "image": "shopify://shop_images/4_1800_x_650_1.jpg",
+            "banner_link": "https://nacach.com/collections/ALL",
             "position": "center",
             "imgpositionvertical": "center",
             "show_video": "no",
-            "video_url": "\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/pexels-video.mp4?v=1606911432",
+            "video_url": "//cdn.shopify.com/s/files/1/0130/5041/3114/files/pexels-video.mp4?v=1606911432",
             "loopvideo": false,
             "muted_video": true,
             "show_infoblock": "no",
@@ -305,7 +314,7 @@
             "btn_custom_styles": "",
             "btn_custom_styles_hover": "",
             "show_customhtml": "no",
-            "code": "<img src=\"\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose<\/div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme<\/div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer<\/div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!<\/a><\/div>\n<\/div>",
+            "code": "<img src=\"//cdn.shopify.com/s/files/1/0130/5041/3114/files/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose</div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme</div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer</div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!</a></div>\n</div>",
             "show_mask": false,
             "show_mask_color": "#191919",
             "show_mask_alpha": 30
@@ -315,12 +324,12 @@
           "type": "slider_list",
           "disabled": true,
           "settings": {
-            "image": "shopify:\/\/shop_images\/WHOLESALEHOLIDAY.png",
-            "banner_link": "https:\/\/nacach.com\/collections\/ALL",
+            "image": "shopify://shop_images/WHOLESALEHOLIDAY.png",
+            "banner_link": "https://nacach.com/collections/ALL",
             "position": "center",
             "imgpositionvertical": "center",
             "show_video": "no",
-            "video_url": "\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/pexels-video.mp4?v=1606911432",
+            "video_url": "//cdn.shopify.com/s/files/1/0130/5041/3114/files/pexels-video.mp4?v=1606911432",
             "loopvideo": false,
             "muted_video": true,
             "show_infoblock": "no",
@@ -357,7 +366,7 @@
             "btn_custom_styles": "",
             "btn_custom_styles_hover": "",
             "show_customhtml": "no",
-            "code": "<img src=\"\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose<\/div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme<\/div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer<\/div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!<\/a><\/div>\n<\/div>",
+            "code": "<img src=\"//cdn.shopify.com/s/files/1/0130/5041/3114/files/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose</div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme</div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer</div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!</a></div>\n</div>",
             "show_mask": false,
             "show_mask_color": "#191919",
             "show_mask_alpha": 30
@@ -367,12 +376,12 @@
           "type": "slider_list",
           "disabled": true,
           "settings": {
-            "image": "shopify:\/\/shop_images\/ming_SoOn_1800_x_650_px_3.png",
-            "banner_link": "shopify:\/\/products\/copy-of-neptune-wax-warmer-for-hard-wax-soft-wax-cans",
+            "image": "shopify://shop_images/ming_SoOn_1800_x_650_px_3.png",
+            "banner_link": "shopify://products/digital-soft-wax-heater-wholesale-cheapest-price-professional",
             "position": "center",
             "imgpositionvertical": "center",
             "show_video": "no",
-            "video_url": "\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/pexels-video.mp4?v=1606911432",
+            "video_url": "//cdn.shopify.com/s/files/1/0130/5041/3114/files/pexels-video.mp4?v=1606911432",
             "loopvideo": false,
             "muted_video": true,
             "show_infoblock": "no",
@@ -409,7 +418,7 @@
             "btn_custom_styles": "",
             "btn_custom_styles_hover": "",
             "show_customhtml": "no",
-            "code": "<img src=\"\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose<\/div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme<\/div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer<\/div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!<\/a><\/div>\n<\/div>",
+            "code": "<img src=\"//cdn.shopify.com/s/files/1/0130/5041/3114/files/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multipurpose</div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme</div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer</div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!</a></div>\n</div>",
             "show_mask": false,
             "show_mask_color": "#191919",
             "show_mask_alpha": 30
@@ -419,8 +428,8 @@
           "type": "slider_list",
           "disabled": true,
           "settings": {
-            "image": "shopify:\/\/shop_images\/Nacach_Wax_-_Web_Banner_-_Main_-_1920x850_-_V2_1.jpg",
-            "banner_link": "shopify:\/\/collections\/all",
+            "image": "shopify://shop_images/Nacach_Wax_-_Web_Banner_-_Main_-_1920x850_-_V2_1.jpg",
+            "banner_link": "shopify://collections/all",
             "position": "center",
             "imgpositionvertical": "center",
             "show_video": "no",
@@ -461,7 +470,7 @@
             "btn_custom_styles": "",
             "btn_custom_styles_hover": "",
             "show_customhtml": "no",
-            "code": "<img src=\"\/\/cdn.shopify.com\/s\/files\/1\/0130\/5041\/3114\/files\/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multi-Purpose<\/div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme<\/div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer<\/div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!<\/a><\/div>\n<\/div>",
+            "code": "<img src=\"//cdn.shopify.com/s/files/1/0130/5041/3114/files/home1_01.png?v=1530224249\" alt=\"slide1\" data-bgposition=\"center center\" data-bgfit=\"cover\" data-bgrepeat=\"no-repeat\"><div class=\"tp-caption tp-caption1 lfb stb text-center\" data-x=\"center\" data-y=\"center\" data-hoffset=\"0\" data-voffset=\"-20\" data-speed=\"600\" data-start=\"900\" data-easing=\"Power4.easeOut\" data-endeasing=\"Power4.easeIn\">\n<div class=\"tp-caption1-wd-1\">Multi-Purpose</div>\n<div class=\"tp-caption1-wd-2\">Premium<br>Shopify Theme</div>\n<div class=\"tp-caption1-wd-3\">30 skins, powerful features, great support, exclusive offer</div>\n<div class=\"tp-caption1-wd-4\"><a href=\"#\" class=\"btn btn-xl\" data-text=\"SHOP NOW!\">SHOP NOW!</a></div>\n</div>",
             "show_mask": false,
             "show_mask_color": "#191919",
             "show_mask_alpha": 30
@@ -501,7 +510,7 @@
         "topoffset": true,
         "fullwidth": true,
         "fullwidth2": false,
-        "data": "<h1 style=\"text-align:center;\">PROFESSIONAL WAXING PRODUCTS, WARMERS, KITS & ACCESSORIES <\/h1>",
+        "data": "<h1 style=\"text-align:center;\">PROFESSIONAL WAXING PRODUCTS, WARMERS, KITS & ACCESSORIES </h1>",
         "usebgcolor": true,
         "usebgcolorfullwidth": true,
         "bgco": "#ffffff"
@@ -515,10 +524,10 @@
           "settings": {
             "use_main_bg_color": true,
             "main_bg_color": "#f7f8fa",
-            "image": "shopify:\/\/shop_images\/softwax_ab3bbc45-d760-4eec-9fd4-b0c9aac170bd.jpg",
+            "image": "shopify://shop_images/softwax_ab3bbc45-d760-4eec-9fd4-b0c9aac170bd.jpg",
             "responsivepoint_image": "768",
             "use_link": true,
-            "link": "shopify:\/\/collections\/soft-wax",
+            "link": "shopify://collections/soft-wax",
             "text_to_left": false,
             "text1": "Soft Wax",
             "text2": "",
@@ -605,10 +614,10 @@
           "settings": {
             "use_main_bg_color": false,
             "main_bg_color": "#f7f8fa",
-            "image": "shopify:\/\/shop_images\/roll-on-wax-category.jpg",
+            "image": "shopify://shop_images/roll-on-wax-category.jpg",
             "responsivepoint_image": "768",
             "use_link": true,
-            "link": "shopify:\/\/collections\/roll-on-wax",
+            "link": "shopify://collections/roll-on-wax",
             "text_to_left": false,
             "text1": "Roll On Wax",
             "text2": "",
@@ -695,10 +704,10 @@
           "settings": {
             "use_main_bg_color": false,
             "main_bg_color": "#f7f8fa",
-            "image": "shopify:\/\/shop_images\/hard-wax-for-waxing-category.jpg",
+            "image": "shopify://shop_images/hard-wax-for-waxing-category.jpg",
             "responsivepoint_image": "768",
             "use_link": true,
-            "link": "shopify:\/\/collections\/hard-wax",
+            "link": "shopify://collections/hard-wax",
             "text_to_left": false,
             "text1": "Hard Wax",
             "text2": "",
@@ -785,10 +794,10 @@
           "settings": {
             "use_main_bg_color": false,
             "main_bg_color": "#f7f8fa",
-            "image": "shopify:\/\/shop_images\/pre-wax-cream-category_86f974bc-c067-4bdd-950a-e82c6ffefb88.jpg",
+            "image": "shopify://shop_images/pre-wax-cream-category_86f974bc-c067-4bdd-950a-e82c6ffefb88.jpg",
             "responsivepoint_image": "768",
             "use_link": true,
-            "link": "shopify:\/\/collections\/pre-wax-care",
+            "link": "shopify://collections/pre-wax-care",
             "text_to_left": false,
             "text1": "Pre Wax Care",
             "text2": "",
@@ -875,10 +884,10 @@
           "settings": {
             "use_main_bg_color": false,
             "main_bg_color": "#f7f8fa",
-            "image": "shopify:\/\/shop_images\/post-wax-creams.jpg",
+            "image": "shopify://shop_images/post-wax-creams.jpg",
             "responsivepoint_image": "768",
             "use_link": true,
-            "link": "shopify:\/\/collections\/post-wax-care",
+            "link": "shopify://collections/post-wax-care",
             "text_to_left": false,
             "text1": "Post Wax Care",
             "text2": "",
@@ -965,10 +974,10 @@
           "settings": {
             "use_main_bg_color": false,
             "main_bg_color": "#f7f8fa",
-            "image": "shopify:\/\/shop_images\/wax-kits-nacach_8ca5f933-efe1-456a-9d4b-66d44ae49862.jpg",
+            "image": "shopify://shop_images/wax-kits-nacach_8ca5f933-efe1-456a-9d4b-66d44ae49862.jpg",
             "responsivepoint_image": "768",
             "use_link": true,
-            "link": "shopify:\/\/collections\/waxing-kits",
+            "link": "shopify://collections/waxing-kits",
             "text_to_left": false,
             "text1": "Waxing Kits",
             "text2": "",
@@ -1128,9 +1137,9 @@
           "type": "item",
           "disabled": true,
           "settings": {
-            "image": "shopify:\/\/shop_images\/nacach_banner_6_1_1_1_-min.png",
+            "image": "shopify://shop_images/nacach_banner_6_1_1_1_-min.png",
             "use_link": true,
-            "link": "shopify:\/\/collections\/hypoallergenic-wax",
+            "link": "shopify://collections/hypoallergenic-wax",
             "use_parallax": true,
             "height1": "650",
             "height2": "550",
@@ -1196,9 +1205,9 @@
         "1636575566c268c96b-2": {
           "type": "item",
           "settings": {
-            "image": "shopify:\/\/shop_images\/nacach-bundle.png",
+            "image": "shopify://shop_images/nacach-bundle.png",
             "use_link": true,
-            "link": "shopify:\/\/collections\/waxing-kits",
+            "link": "shopify://collections/waxing-kits",
             "use_parallax": true,
             "height1": "650",
             "height2": "550",
@@ -1277,11 +1286,11 @@
           "settings": {
             "use_main_bg_color": false,
             "main_bg_color": "#f7f8fa",
-            "image": "shopify:\/\/shop_images\/warmer_1.jpg",
-            "image2": "shopify:\/\/shop_images\/warmer_1.jpg",
+            "image": "shopify://shop_images/warmer_1.jpg",
+            "image2": "shopify://shop_images/warmer_1.jpg",
             "responsivepoint_image": "768",
             "use_link": true,
-            "link": "shopify:\/\/collections\/wax-warmer",
+            "link": "shopify://collections/wax-warmer",
             "text_to_left": false,
             "text1": "",
             "text2": "Wax Warmers",
@@ -1368,11 +1377,11 @@
           "settings": {
             "use_main_bg_color": false,
             "main_bg_color": "#f7f8fa",
-            "image": "shopify:\/\/shop_images\/sugar_608_x_521_px_2.png",
-            "image2": "shopify:\/\/shop_images\/sugar_608_x_521_px_2.png",
+            "image": "shopify://shop_images/sugar_608_x_521_px_2.png",
+            "image2": "shopify://shop_images/sugar_608_x_521_px_2.png",
             "responsivepoint_image": "768",
             "use_link": true,
-            "link": "shopify:\/\/collections\/sugar-paste",
+            "link": "shopify://collections/sugar-paste",
             "text_to_left": false,
             "text1": "",
             "text2": "Sugar Paste",
@@ -1459,11 +1468,11 @@
           "settings": {
             "use_main_bg_color": false,
             "main_bg_color": "#f7f8fa",
-            "image": "shopify:\/\/shop_images\/accessories_2.png",
-            "image2": "shopify:\/\/shop_images\/accessories_2.png",
+            "image": "shopify://shop_images/accessories_2.png",
+            "image2": "shopify://shop_images/accessories_2.png",
             "responsivepoint_image": "768",
             "use_link": true,
-            "link": "shopify:\/\/collections\/accessories",
+            "link": "shopify://collections/accessories",
             "text_to_left": false,
             "text1": "",
             "text2": "Waxing Accessories",
@@ -1680,7 +1689,7 @@
         "top_offset": "normal",
         "fullwidth": true,
         "showimage": true,
-        "image": "shopify:\/\/shop_images\/w1200_eb34_img.png",
+        "image": "shopify://shop_images/w1200_eb34_img.png",
         "text1": "Earn Exclusive Rewards",
         "text2": "At Nacach, we love our loyal customers. Earn beads for actions and redeem for discounts. Join our Nacach Rewards for free today to begin collecting and redeeming your Beads.",
         "showbtn": true,
@@ -1689,7 +1698,7 @@
         "linkbtnsizetext": "18",
         "linkbtnweighttext": "400",
         "btntext": "Register Now",
-        "btnurl": "https:\/\/nacach.com\/#smile-home",
+        "btnurl": "https://nacach.com/#smile-home",
         "bg_color": "#e22f6b",
         "cbtntext": "#ffffff",
         "bg_color_a": "#9d1f49",
@@ -1739,7 +1748,7 @@
         "topoffset": true,
         "fullwidth": false,
         "fullwidth2": true,
-        "data": "<div style=\"padding:80px;\">\n<h2 style=\"text-align:center;padding-bottom:60px;font-size:24px;\">Learn More About Waxing<\/h2>\n<div class=\"row\">\n<div class=\"col-md-4\">\n<h3 style=\"text-align:center;padding-bottom:0;font-size:24px;\">How To Apply Hard Wax<\/h3>\n<iframe width=\"100%\" height=\"300px\" src=\"https:\/\/www.youtube.com\/embed\/dYpTpgrMAmU?rel=0\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen><\/iframe>\n<\/div>\n<div class=\"col-md-4\">\n<h3 style=\"text-align:center; padding-bottom:0;font-size:24px;\">How To Apply Roll-On Wax<\/h3>\n<iframe width=\"100%\" height=\"300px\" src=\"https:\/\/www.youtube.com\/embed\/0TVd7secAuM?rel=0\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen><\/iframe>\n<\/div>\n<div class=\"col-md-4\">\n<h3 style=\"text-align:center;padding-bottom:0;font-size:24px;\">How To Apply Soft Wax<\/h3>\n<iframe width=\"100%\" height=\"300px\" src=\"https:\/\/www.youtube.com\/embed\/6VKmDmoojGE?rel=0\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen><\/iframe>\n<\/div>\n<\/div>\n<\/div>",
+        "data": "<div style=\"padding:80px;\">\n<h2 style=\"text-align:center;padding-bottom:60px;font-size:24px;\">Learn More About Waxing</h2>\n<div class=\"row\">\n<div class=\"col-md-4\">\n<h3 style=\"text-align:center;padding-bottom:0;font-size:24px;\">How To Apply Hard Wax</h3>\n<iframe width=\"100%\" height=\"300px\" src=\"https://www.youtube.com/embed/dYpTpgrMAmU?rel=0\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>\n</div>\n<div class=\"col-md-4\">\n<h3 style=\"text-align:center; padding-bottom:0;font-size:24px;\">How To Apply Roll-On Wax</h3>\n<iframe width=\"100%\" height=\"300px\" src=\"https://www.youtube.com/embed/0TVd7secAuM?rel=0\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>\n</div>\n<div class=\"col-md-4\">\n<h3 style=\"text-align:center;padding-bottom:0;font-size:24px;\">How To Apply Soft Wax</h3>\n<iframe width=\"100%\" height=\"300px\" src=\"https://www.youtube.com/embed/6VKmDmoojGE?rel=0\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>\n</div>\n</div>\n</div>",
         "usebgcolor": true,
         "usebgcolorfullwidth": true,
         "bgco": "#fff9f9"
